@@ -1,0 +1,27 @@
+using MotoPartsAPI.Enums;
+
+namespace MotoPartsAPI.Models;
+
+public class User
+{
+    public int Id { get; set; }
+
+    public string FullName { get; set; } = string.Empty;
+
+    public string Email { get; set; } = string.Empty;
+
+    public string PasswordHash { get; set; } = string.Empty;
+
+    public UserRole Role { get; set; }
+
+    public bool IsActive { get; set; } = true;
+
+    public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+    // Navigation properties
+    public ICollection<InventoryMovement> InventoryMovements { get; set; }
+        = new List<InventoryMovement>();
+
+    public ICollection<PieceRequest> PieceRequests { get; set; }
+        = new List<PieceRequest>();
+}
