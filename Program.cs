@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using MotoPartsAPI.Data;
+using MotoPartsAPI.Services;
+using MotoPartsAPI.Services.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
