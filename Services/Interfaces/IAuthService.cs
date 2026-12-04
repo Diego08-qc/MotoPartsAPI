@@ -5,7 +5,7 @@ namespace MotoPartsAPI.Services.Interfaces;
 
 public interface IAuthService
 {
-    Task<LoginResponseDto> LoginAsync(
+    Task<LoginResponseDto?> LoginAsync(
         LoginRequestDto request,
         CancellationToken cancellationToken = default
     );

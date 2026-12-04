@@ -1,11 +1,8 @@
-using MotoPartsAPI.DTOs.Auth;
+using MotoPartsAPI.Models;
 
 namespace MotoPartsAPI.Services.Interfaces;
 
-public interface IAuthService
+public interface ITokenService
 {
-    Task<LoginResponseDto?> LoginAsync(
-        LoginRequestDto request,
-        CancellationToken cancellationToken = default
-    );
+    (string Token, DateTime ExpiresAt) GenerateToken(User user);
 }
